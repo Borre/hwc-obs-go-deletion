@@ -1,0 +1,21 @@
+# Example file containing object keys to delete
+# One object key per line
+# Lines starting with # are ignored and can be used for comments
+
+# Example log files
+logs/2024/01/app.log
+logs/2024/01/error.log
+logs/2024/02/app.log
+logs/2024/02/error.log
+
+# Example temporary files
+temp/cache_001.tmp
+temp/cache_002.tmp
+temp/backup_old.zip
+
+# Example user uploads
+uploads/user1/profile.jpg
+uploads/user2/document.pdf
+uploads/user3/video.mp4
+
+# Add your actual object keys below
